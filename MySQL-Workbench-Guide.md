@@ -25,7 +25,7 @@
 
 9) **Schema Privileges:**
   **Add Entry:**
-    _Selected Schema _- appname_development;
+    _Selected Schema_ - appname_development;
 
 10) **Select "ALL" (Apply)**
 
